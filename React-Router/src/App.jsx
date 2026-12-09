@@ -1,22 +1,33 @@
 import React from "react";
 import NavBar from "./components/NavBar";
-import { Route, Routes } from "react-router-dom";
+import {
+  createBrowserRouter,
+  createRoutesFromElements,
+  Route,
+  RouterProvider,
+  Routes,
+} from "react-router-dom";
 import Home from "./pages/Home";
 import About from "./pages/About";
 import Products from "./pages/Products";
 import Contacts from "./pages/Contacts";
+import RootLayout from "./layout/RootLayout";
 
 const App = () => {
-  return (
-    <>
-      <NavBar />
-      <Routes>
-        <Route path="/" element={<Home />} />
+  const router = createBrowserRouter(
+    createRoutesFromElements(
+      <Route path="/" element={<RootLayout />}>
+        <Route index element={<Home />} />
         <Route path="/about" element={<About />} />
         <Route path="/products" element={<Products />} />
         <Route path="/contacts" element={<Contacts />} />
-      </Routes>
-      <div>App</div>
+      </Route>,
+    ),
+  );
+
+  return (
+    <>
+      <RouterProvider router={router} />
     </>
   );
 };

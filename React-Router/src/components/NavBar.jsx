@@ -3,23 +3,19 @@ import { Link } from "react-router-dom";
 
 const NavBar = () => {
   return (
-    <div>
-      <ul>
-        <Link to={"/"}>
-          {" "}
-          <li>Home</li>
-        </Link>
-        <Link to={"/about"}>
-          <li>About</li>{" "}
-        </Link>
-        <Link to={"/contacts"}>
-          {" "}
-          <li>Contact</li>
-        </Link>
-        <Link to={"/products"}>
-          <li>Products</li>{" "}
-        </Link>
-      </ul>
+    <div className="container">
+      <Link to={"/"} className="navBtn">
+        Home
+      </Link>
+      <Link to={"/about"} className="navBtn">
+        About
+      </Link>
+      <Link to={"/contacts"} className="navBtn">
+        Contact
+      </Link>
+      <Link to={"/products"} className="navBtn">
+        Products
+      </Link>
     </div>
   );
 };
