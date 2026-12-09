@@ -10,17 +10,22 @@ import {
 import Home from "./pages/Home";
 import About from "./pages/About";
 import Products from "./pages/Products";
-import Contacts from "./pages/Contacts";
 import RootLayout from "./layout/RootLayout";
+import ContactLayout from "./layout/ContactLayout";
+import ContactInfo from "./components/ContactInfo";
+import ContactForm from "./components/ContactForm";
 
 const App = () => {
   const router = createBrowserRouter(
     createRoutesFromElements(
       <Route path="/" element={<RootLayout />}>
         <Route index element={<Home />} />
-        <Route path="/about" element={<About />} />
-        <Route path="/products" element={<Products />} />
-        <Route path="/contacts" element={<Contacts />} />
+        <Route path="about" element={<About />} />
+        <Route path="products" element={<Products />} />
+        <Route path="contacts" element={<ContactLayout />}>
+          <Route path="info" element={<ContactInfo />} />
+          <Route path="form" element={<ContactForm />} />
+        </Route>
       </Route>,
     ),
   );
