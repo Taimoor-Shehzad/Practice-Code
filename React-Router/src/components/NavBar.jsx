@@ -1,21 +1,21 @@
 import React from "react";
-import { Link } from "react-router-dom";
+import { Link, NavLink } from "react-router-dom";
 
 const NavBar = () => {
   return (
     <div className="container">
-      <Link to={"/"} className="navBtn">
+      <NavLink to={"/"} className="navBtn">
         Home
-      </Link>
-      <Link to={"/about"} className="navBtn">
+      </NavLink>
+      <NavLink to={"/about"} className="navBtn">
         About
-      </Link>
-      <Link to={"/contacts"} className="navBtn">
+      </NavLink>
+      <NavLink to={"/contacts"} className="navBtn">
         Contact
-      </Link>
-      <Link to={"/products"} className="navBtn">
+      </NavLink>
+      <NavLink to={"/products"} className="navBtn">
         Products
-      </Link>
+      </NavLink>
     </div>
   );
 };
