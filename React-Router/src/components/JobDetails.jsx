@@ -26,5 +26,8 @@ export default JobDetails;
 export const jobDetailsLoader = async ({ params }) => {
   const { id } = params;
   const res = await fetch(`http://localhost:5000/jobs/${id}`);
+  if (!res.ok) {
+    throw new Error("Could not found the job detail");
+  }
   return res.json();
 };
