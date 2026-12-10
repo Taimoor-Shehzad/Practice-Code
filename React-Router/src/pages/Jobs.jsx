@@ -6,7 +6,7 @@ const Jobs = () => {
   return (
     <div
       className="pageText"
-      style={{ display: "flex", flexDirection: "row", gap: 4 }}
+      style={{ display: "flex", flexDirection: "column", gap: 4 }}
     >
       {jobsData.map((job) => {
         return (
@@ -18,8 +18,8 @@ const Jobs = () => {
               color: "black",
               gap: 8,
             }}
+            to={job.id}
           >
-            <h4>{job.id}</h4>
             <p>{job.location}</p>
           </Link>
         );
