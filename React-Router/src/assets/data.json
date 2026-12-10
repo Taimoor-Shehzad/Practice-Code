@@ -1,0 +1,22 @@
+{
+  "jobs":[
+    {
+      "id": 1,
+      "title": "Sr. React Developer",
+      "salary": 50000,
+      "location": "London UK"
+    },
+    {
+      "id": 2,
+      "title": "MERN Stack Dev",
+      "salary": 23000,
+      "location": "China Japan"
+    },
+    {
+      "id": 3,
+      "title": "React Native Dev",
+      "salary": 83000,
+      "location": "UK Canada"
+    }
+  ]
+}

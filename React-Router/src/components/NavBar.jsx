@@ -16,6 +16,9 @@ const NavBar = () => {
       <NavLink to={"/products"} className="navBtn">
         Products
       </NavLink>
+      <NavLink to={"/jobs"} className="navBtn">
+        Jobs
+      </NavLink>
     </div>
   );
 };
